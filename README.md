@@ -1,3 +1,26 @@
+# SIKAP (Sistem Informasi Kedisiplinan dan Administrasi Peserta Didik)
+
+**SIKAP** adalah aplikasi berbasis web yang dikembangkan untuk mempermudah pengelolaan data kedisiplinan, pencatatan pelanggaran, serta administrasi peserta didik secara terintegrasi dan efisien.
+
+## 🌐 Tautan Aplikasi (Live Demo)
+Aplikasi dapat diakses secara daring melalui tautan berikut:  
+👉 [https://sikaprubymia.infinityfreeapp.com/](https://sikaprubymia.infinityfreeapp.com/)
+
+## 👥 Anggota Kelompok
+* **Ruby Maulida** (2510131120001)
+* **Kholishotul Ilmia** (2510131220019)
+
+## ✨ Fitur Utama
+* **Manajemen Data Peserta Didik:** Pengelolaan data profil dan kelas peserta didik.
+* **Pencatatan Kedisiplinan & Pelanggaran:** Input kategori pelanggaran, poin pelanggaran, serta riwayat kedisiplinan siswa.
+* **Hak Akses Multi-Role:** Pembagian hak akses pengguna sesuai peran (*role*) dalam lingkungan sekolah.
+* **Laporan & Rekapitulasi:** Pemantauan dan pencetakan laporan data kedisiplinan serta administrasi peserta didik.
+
+## 🛠️ Teknologi yang Digunakan
+* **Framework Backend:** Laravel (PHP)
+* **Frontend:** Blade Template, HTML5, CSS3, Bootstrap / Tailwind CSS
+* **Database:** MySQL
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
