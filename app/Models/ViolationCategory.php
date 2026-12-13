@@ -6,7 +6,13 @@ use Illuminate\Database\Eloquent\Model;
 
 class ViolationCategory extends Model
 {
-    protected $fillable = ['name', 'description', 'points', 'is_active'];
+    protected $fillable = [
+        'name',
+        'severity',
+        'description',
+        'points',
+        'is_active',
+    ];
 
     protected $casts = [
         'is_active' => 'boolean',

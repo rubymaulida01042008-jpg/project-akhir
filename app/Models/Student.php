@@ -10,8 +10,14 @@ class Student extends Model
     use SoftDeletes;
 
     protected $fillable = [
-        'classroom_id', 'student_number', 'name', 'gender',
-        'guardian_name', 'guardian_phone', 'is_active',
+        'classroom_id',
+        'student_number',
+        'name',
+        'photo',
+        'gender',
+        'guardian_name',
+        'guardian_phone',
+        'is_active',
     ];
 
     protected $casts = [
@@ -38,8 +44,6 @@ class Student extends Model
         return $this->hasMany(WhatsappMessageLog::class);
     }
 
-    // Total poin dihitung dari tabel violations, tidak disimpan sebagai kolom,
-    // jadi tidak mungkin terhitung ganda.
     public function getTotalPointsAttribute(): int
     {
         return (int) $this->violations()->sum('points');

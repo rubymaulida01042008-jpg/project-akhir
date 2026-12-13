@@ -8,18 +8,15 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::create('violation_categories', function (Blueprint $table) {
-            $table->id();
-            $table->string('name')->unique();
-            $table->text('description')->nullable();
-            $table->unsignedSmallInteger('points');          // bobot poin, diatur Admin
-            $table->boolean('is_active')->default(true);
-            $table->timestamps();
+        Schema::table('violation_categories', function (Blueprint $table) {
+            $table->string('severity', 20)->default('ringan')->after('name');
         });
     }
 
     public function down(): void
     {
-        Schema::dropIfExists('violation_categories');
+        Schema::table('violation_categories', function (Blueprint $table) {
+            $table->dropColumn('severity');
+        });
     }
 };
